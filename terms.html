@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SpeedTrack — Kullanım Koşulları / Terms of Use</title>
+<style>
+:root{--bg:#0a0a0c;--surface:#13131a;--card:#1a1a24;--border:#26262f;--text:#e4e4e7;--dim:#a1a1aa;--faint:#71717a;--orange:#ff7a00;--green:#22c55e}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Inter','Segoe UI',sans-serif;line-height:1.7;padding:24px;min-height:100vh}
+.wrap{max-width:840px;margin:0 auto}
+.header{display:flex;align-items:center;justify-content:space-between;margin-bottom:32px;padding-bottom:20px;border-bottom:1px solid var(--border)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-logo{width:42px;height:42px;background:var(--orange);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:22px}
+.brand-name{font-size:20px;font-weight:800}
+.brand-by{font-size:12px;color:var(--faint);margin-top:2px}
+.lang-tabs{display:flex;gap:4px;background:var(--surface);border-radius:10px;padding:4px;border:1px solid var(--border)}
+.lang-tab{padding:8px 18px;border-radius:6px;cursor:pointer;font-weight:600;font-size:13px;color:var(--dim);transition:all .15s}
+.lang-tab.active{background:var(--orange);color:#000}
+.section{display:none}
+.section.active{display:block}
+h1{font-size:32px;font-weight:900;margin-bottom:8px;background:linear-gradient(135deg,var(--text) 0%,var(--orange) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.updated{color:var(--faint);font-size:13px;margin-bottom:32px}
+h2{font-size:20px;font-weight:800;margin-top:32px;margin-bottom:14px;color:var(--orange);display:flex;align-items:baseline;gap:10px}
+h2 .num{font-family:'SF Mono',Consolas,monospace;font-size:14px;color:var(--faint);font-weight:600}
+p{margin-bottom:14px;color:var(--text)}
+strong{color:var(--text);font-weight:700}
+ul{margin-left:20px;margin-bottom:14px}
+li{margin-bottom:8px;color:var(--dim)}
+.callout{background:var(--surface);border-left:3px solid var(--orange);padding:14px 18px;margin:16px 0;border-radius:0 8px 8px 0;font-size:14px;color:var(--dim)}
+a{color:var(--orange);text-decoration:none}
+a:hover{text-decoration:underline}
+.footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--border);text-align:center;color:var(--faint);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <div class="brand">
+      <div class="brand-logo">🛣</div>
+      <div>
+        <div class="brand-name">SpeedTrack</div>
+        <div class="brand-by">by SouthIonic</div>
+      </div>
+    </div>
+    <div class="lang-tabs">
+      <div class="lang-tab active" onclick="setLang('tr')">Türkçe</div>
+      <div class="lang-tab" onclick="setLang('en')">English</div>
+    </div>
+  </div>
+
+  <!-- TÜRKÇE -->
+  <div class="section active" id="tr">
+    <h1>Kullanım Koşulları</h1>
+    <div class="updated"><strong>Son güncelleme:</strong> 2026</div>
+
+    <h2><span class="num">1.</span> Kabul</h2>
+    <p>SpeedTrack uygulamasını indirerek ve kullanarak bu kullanım koşullarını kabul etmiş olursunuz.</p>
+
+    <h2><span class="num">2.</span> Hizmet Tanımı</h2>
+    <p>SpeedTrack, GPS tabanlı ortalama hız ölçümü ve hız koridoru takibi sağlayan bir sürüş asistanı uygulamasıdır. Uygulama bilgilendirme amaçlıdır ve resmi bir trafik denetim aracı değildir.</p>
+
+    <h2><span class="num">3.</span> Sorumluluk Reddi</h2>
+    <ul>
+      <li>SpeedTrack'in sunduğu hız, mesafe ve koridor verileri bilgilendirme amaçlıdır.</li>
+      <li>GPS doğruluğu çevresel faktörlere bağlı olarak değişebilir.</li>
+      <li>Uygulama, trafik cezası almayacağınızı garanti etmez.</li>
+      <li>Sürüş sırasında tüm trafik kurallarına uymanız sizin sorumluluğunuzdadır.</li>
+      <li>SouthIonic, uygulamanın kullanımından kaynaklanan doğrudan veya dolaylı zararlardan sorumlu değildir.</li>
+    </ul>
+    <div class="callout">⚠ Sürücü, her durumda Karayolları Trafik Kanunu (2918 sayılı Kanun) ve ilgili mevzuata uymakla yükümlüdür. SpeedTrack, trafik kurallarına uyumun yerine geçmez.</div>
+
+    <h2><span class="num">4.</span> Fikri Mülkiyet</h2>
+    <p>SpeedTrack uygulaması, tasarımı ve içeriği SouthIonic'e aittir. İzinsiz kopyalanması, dağıtılması veya tersine mühendislik yapılması yasaktır.</p>
+
+    <h2><span class="num">5.</span> Güncelleme ve Değişiklikler</h2>
+    <p>SouthIonic, uygulamayı ve bu koşulları önceden bildirimde bulunmaksızın güncelleme hakkını saklı tutar.</p>
+
+    <h2><span class="num">6.</span> İletişim</h2>
+    <p>E-posta: <a href="mailto:southionic@gmail.com">southionic@gmail.com</a></p>
+  </div>
+
+  <!-- ENGLISH -->
+  <div class="section" id="en">
+    <h1>Terms of Use</h1>
+    <div class="updated"><strong>Last updated:</strong> 2026</div>
+
+    <h2><span class="num">1.</span> Acceptance</h2>
+    <p>By downloading and using SpeedTrack, you agree to these terms of use.</p>
+
+    <h2><span class="num">2.</span> Service Description</h2>
+    <p>SpeedTrack is a GPS-based driving assistant that provides average speed measurement and speed corridor tracking. The app is for informational purposes only and is not an official traffic enforcement tool.</p>
+
+    <h2><span class="num">3.</span> Disclaimer</h2>
+    <ul>
+      <li>Speed, distance, and corridor data provided by SpeedTrack is for informational purposes only.</li>
+      <li>GPS accuracy may vary depending on environmental factors.</li>
+      <li>The app does not guarantee that you will not receive traffic fines.</li>
+      <li>You are responsible for complying with all traffic laws while driving.</li>
+      <li>SouthIonic is not liable for any direct or indirect damages resulting from the use of the app.</li>
+    </ul>
+    <div class="callout">⚠ The driver is at all times responsible for complying with the Turkish Highway Traffic Law (No. 2918) and other applicable regulations. SpeedTrack does not replace compliance with traffic rules.</div>
+
+    <h2><span class="num">4.</span> Intellectual Property</h2>
+    <p>SpeedTrack, its design, and content are the property of SouthIonic. Unauthorized copying, distribution, or reverse engineering is prohibited.</p>
+
+    <h2><span class="num">5.</span> Updates and Changes</h2>
+    <p>SouthIonic reserves the right to update the app and these terms without prior notice.</p>
+
+    <h2><span class="num">6.</span> Contact</h2>
+    <p>Email: <a href="mailto:southionic@gmail.com">southionic@gmail.com</a></p>
+  </div>
+
+  <div class="footer">© 2026 SouthIonic. All rights reserved.</div>
+</div>
+
+<script>
+function setLang(l){
+  document.querySelectorAll('.lang-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  event.target.classList.add('active');
+  document.getElementById(l).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
